@@ -21,4 +21,3 @@ I'm a software engineer with experience building scalable backend systems, distr
 [LinkedIn](https://www.linkedin.com/in/rahul-h-u/) ·
 [GitHub](https://github.com/RahulUmamahesha) ·
 [Google Scholar](https://scholar.google.com/citations?user=bnK6HzAAAAAJ) ·
-[Email](mailto:rahulhu29mahesh@gmail.com)
